@@ -14,6 +14,7 @@
 
   <p>
     <a href="https://github.com/pigeon-studios-uk/pigeon-no-air-control/releases/latest"><strong>Download</strong></a> ·
+    <a href="https://pigeonstudios.co.uk/free/pigeon-no-air-control/">Website</a> ·
     <a href="#installation">Install</a> ·
     <a href="#configuration">Configure</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
